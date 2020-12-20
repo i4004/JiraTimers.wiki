@@ -8,5 +8,5 @@ For example do it via powershell script:
 
 ```powershell
 $env:HOMEDRIVE = "C:\"
-& "C:\Users\alexander.kr\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JiraTimers.lnk"
+& "C:\Users\%USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JiraTimers.lnk"
 ```
